@@ -17,14 +17,14 @@ INSERT INTO question
 VALUES
 ('Which annotation is used to create a REST controller in Spring Boot?',
  '@Controller', '@Service', '@Repository', '@RestController',
- '@RestController', 'Easy', 'Spring Boot');
+ '@RestController', 'Easy', 'SpringBoot');
 
 INSERT INTO question
 (question_title, option1, option2, option3, option4, right_answer, difficultylevel, category)
 VALUES
 ('Which file is used to configure Spring Boot application properties?',
  'config.xml', 'application.properties', 'spring.xml', 'pom.properties',
- 'application.properties', 'Easy', 'Spring Boot');
+ 'application.properties', 'Easy', 'SpringBoot');
 
 INSERT INTO question
 (question_title, option1, option2, option3, option4, right_answer, difficultylevel, category)
@@ -68,4 +68,4 @@ VALUES
 ('What does Spring Boot primarily help with?',
  'Writing SQL queries', 'Reducing boilerplate configuration',
  'Designing UI', 'Managing hardware',
- 'Reducing boilerplate configuration', 'Medium', 'Spring Boot');
+ 'Reducing boilerplate configuration', 'Medium', 'SpringBoot');
