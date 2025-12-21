@@ -1,7 +1,7 @@
 package com.steverado.quizApp.service;
 
-import com.steverado.quizApp.Dao.QuestionDao;
-import com.steverado.quizApp.Question;
+import com.steverado.quizApp.dao.QuestionDao;
+import com.steverado.quizApp.model.Question;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
